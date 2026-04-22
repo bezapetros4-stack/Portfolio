@@ -1,0 +1,60 @@
+
+        body{
+        
+        
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background: #f4f4f4;
+            color: #333;
+        }
+        r {
+            background:linear-gradient(90deg,#1e3e1e00,#1e7e1e) ;
+            color: white;
+            padding:30px;
+            width: 500px;
+            height: 80px;
+
+        }
+        nav ul{
+        list-style: none;
+            padding:0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            background-color:#444;
+        }
+        nav ul li{
+            padding: 15px;
+            margin: 15px;
+        }
+
+            nav ul li{
+            color: gree rgb (19,17,17);
+            margin: 10px;
+            font-weight: bold;
+            transition: color 0.3s;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .project {
+            background:gray;
+            margin: 10px 0;
+            padding: 15px;
+            border: 3px solid#add;
+            border-radius:15px ;
+        }
+        ul li{
+            list-style-type: none;
+            padding:0;
+        }
+        ul li{
+            background:#fff;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 5px;
+        }
